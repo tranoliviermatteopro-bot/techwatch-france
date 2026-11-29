@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url><loc>https://techwatch.fr/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+    <url><loc>https://techwatch.fr/articles/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+    <url><loc>https://techwatch.fr/a-propos/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+    <url><loc>https://techwatch.fr/articles/2026-11-29_saas_startups_trends_2026.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+    <url><loc>https://techwatch.fr/articles/2026-11-29_france_tech_news_e-commerce.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+    <url><loc>https://techwatch.fr/articles/2026-11-29_ai_automation_business_opportunities.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+</urlset>

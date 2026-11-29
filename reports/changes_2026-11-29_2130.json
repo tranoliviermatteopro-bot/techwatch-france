@@ -1,0 +1,26 @@
+[
+  {
+    "competitor": "Journal du Net",
+    "url": "https://www.journaldunet.com",
+    "detected_at": "2026-11-29T21:30:37.782871",
+    "type": "content_change"
+  },
+  {
+    "competitor": "FrenchWeb",
+    "url": "https://www.frenchweb.fr",
+    "detected_at": "2026-11-29T21:30:38.340654",
+    "type": "content_change"
+  },
+  {
+    "competitor": "Maddyness",
+    "url": "https://www.maddyness.com",
+    "detected_at": "2026-11-29T21:30:39.567318",
+    "type": "content_change"
+  },
+  {
+    "competitor": "IT Social",
+    "url": "https://www.itsocial.fr",
+    "detected_at": "2026-11-29T21:30:40.959294",
+    "type": "content_change"
+  }
+]

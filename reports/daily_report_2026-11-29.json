@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T21:29:45.163804",
+  "research": [
+    {
+      "topic": "SaaS startups trends 2026",
+      "results_found": 5
+    },
+    {
+      "topic": "AI automation business opportunities",
+      "results_found": 5
+    },
+    {
+      "topic": "France tech news e-commerce",
+      "results_found": 5
+    }
+  ],
+  "content_generated": [
+    "2026-11-29_saas_startups_trends_2026.md",
+    "2026-11-29_ai_automation_business_opportunities.md",
+    "2026-11-29_france_tech_news_e-commerce.md"
+  ],
+  "status": "completed"
+}

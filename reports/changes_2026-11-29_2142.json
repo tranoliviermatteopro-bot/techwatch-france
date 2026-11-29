@@ -1,0 +1,20 @@
+[
+  {
+    "competitor": "FrenchWeb",
+    "url": "https://www.frenchweb.fr",
+    "detected_at": "2026-11-29T21:42:45.765446",
+    "type": "content_change"
+  },
+  {
+    "competitor": "Maddyness",
+    "url": "https://www.maddyness.com",
+    "detected_at": "2026-11-29T21:42:46.820186",
+    "type": "content_change"
+  },
+  {
+    "competitor": "IT Social",
+    "url": "https://www.itsocial.fr",
+    "detected_at": "2026-11-29T21:42:48.128520",
+    "type": "content_change"
+  }
+]
